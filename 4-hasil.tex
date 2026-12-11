@@ -1,0 +1,307 @@
+% Memerlukan paket: graphicx, longtable, booktabs, float, amsmath, array.
+% Berkas ini dihasilkan oleh skrip/susun_bab.py dari data SIMULASI.
+\providecommand{\perlusitasi}{\textbf{[perlu sitasi]}}
+
+\chapter{HASIL DAN PEMBAHASAN}
+
+Bab ini melaporkan hasil pengolahan data dan membahasnya dengan landasan kepustakaan pada Bab 2. Bagian hasil memuat angka dan keputusan uji tanpa interpretasi teoretis, sedangkan bagian pembahasan menafsirkan temuan dan menjawab rumusan masalah.
+
+\begin{center}
+\fbox{\parbox{0.92\linewidth}{\small\textbf{Catatan data simulasi.} Seluruh angka pada bab ini dibangkitkan secara simulasi untuk keperluan tugas mata kuliah, tidak untuk dipublikasikan secara formal, dan bukan hasil survei terhadap responden yang sesungguhnya. Skrip pembangkitan dan analisis disertakan sebagai berkas pendukung, dan seluruh angka harus diganti dengan hasil pengolahan data nyata sebelum naskah diajukan sebagai skripsi.}}
+\end{center}
+
+\section{Hasil Penelitian}
+
+\subsection{Pelaksanaan Pengumpulan Data dan Karakteristik Responden}
+
+Kuesioner daring diisi oleh 128 responden pada tahap pengumpulan data utama. Sebanyak 28 respons dikeluarkan setelah penyaringan, yaitu sembilan respons karena tidak memenuhi kriteria keaktifan atau afiliasi, tujuh respons karena jawaban tidak lengkap, lima respons karena terduplikasi, dan tujuh respons karena jawaban seragam pada seluruh butir. Dengan demikian, 100 respons valid dianalisis, sedangkan 30 responden uji coba dianalisis terpisah.
+
+Jumlah tersebut memenuhi batas minimum 77 responden tetapi belum mencapai target 119 responden pada Bab 3. Dengan ukuran efek $f^2 = 0{,}15$ dan $\alpha = 0{,}05$, daya uji F untuk 100 responden sebesar 0,90, sedangkan daya uji untuk satu koefisien sebesar 0,97. Karakteristik responden disajikan pada Tabel~\ref{tab:profil}.
+
+\begin{table}[H]
+\centering\small
+\caption{Karakteristik responden ($N = 100$, data simulasi)}\label{tab:profil}
+\begin{tabular}{>{\raggedright\arraybackslash}p{6.5cm} r r}
+\toprule
+\textbf{Karakteristik} & \textbf{Jumlah} & \textbf{Persentase}\\
+\midrule
+\multicolumn{3}{l}{\textbf{Jenis tim}}\\
+Kepanitiaan acara & 58 & 58\%\\
+Organisasi (program kerja) & 42 & 42\%\\
+\multicolumn{3}{l}{\textbf{Jabatan}}\\
+Anggota/staf & 63 & 63\%\\
+Koordinator divisi & 26 & 26\%\\
+Pengurus inti & 11 & 11\%\\
+\multicolumn{3}{l}{\textbf{Lama keanggotaan}}\\
+$<$ 6 bulan & 34 & 34\%\\
+6--12 bulan & 41 & 41\%\\
+$>$ 12 bulan & 25 & 25\%\\
+\multicolumn{3}{l}{\textbf{Pengalaman memakai aplikasi}}\\
+$<$ 1 tahun & 18 & 18\%\\
+1--2 tahun & 47 & 47\%\\
+$>$ 2 tahun & 35 & 35\%\\
+\multicolumn{3}{l}{\textbf{Aplikasi utama}}\\
+Aplikasi pengelolaan tugas & 29 & 29\%\\
+Spreadsheet & 33 & 33\%\\
+Penyimpanan awan & 14 & 14\%\\
+Grup percakapan & 24 & 24\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Responden terbanyak berasal dari kepanitiaan acara (58\%) dan berstatus anggota atau staf (63\%). Sebagian besar responden telah menjadi anggota selama 6 sampai 12 bulan (41\%) dan memiliki pengalaman memakai aplikasi pengelolaan proyek selama 1 sampai 2 tahun (47\%). Spreadsheet merupakan aplikasi utama yang paling banyak dinilai (33\%), diikuti aplikasi pengelolaan tugas (29\%) dan grup percakapan (24\%).
+
+\subsection{Statistik Deskriptif}
+
+Statistik deskriptif skor jumlah setiap variabel disajikan pada Tabel~\ref{tab:deskriptif}, dan sebaran rerata butir ditampilkan pada Gambar~\ref{fig:boxplot}. Rerata butir digunakan agar variabel dengan jumlah butir berbeda dapat dibandingkan pada skala 1 sampai 5.
+
+\begin{table}[H]
+\centering\small
+\caption{Statistik deskriptif skor variabel ($N = 100$, data simulasi)}\label{tab:deskriptif}
+\begin{tabular}{>{\raggedright\arraybackslash}p{4.2cm} c c c c c c c}
+\toprule
+\textbf{Variabel} & \textbf{Butir} & \textbf{Mean} & \textbf{Median} & \textbf{SD} & \textbf{Min} & \textbf{Maks} & \textbf{Rerata butir}\\
+\midrule
+Kualitas Sistem ($X_1$) & 5 & 18,24 & 18,0 & 3,76 & 8 & 25 & 3,65\\
+Kualitas Informasi ($X_2$) & 4 & 14,85 & 15,0 & 3,36 & 6 & 20 & 3,71\\
+Pemanfaatan Fitur ($X_3$) & 4 & 15,22 & 15,0 & 2,75 & 9 & 20 & 3,81\\
+Efektivitas Koordinasi ($Y$) & 4 & 14,80 & 15,0 & 3,16 & 6 & 20 & 3,70\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.78\linewidth]{babs/images/boxplot.pdf}
+\caption{Boxplot rerata butir setiap variabel (data simulasi)}\label{fig:boxplot}
+\end{figure}
+
+Rerata butir keempat variabel berada pada rentang 3,65 sampai 3,81. Rerata butir terendah dimiliki oleh Kualitas Sistem dan tertinggi oleh Pemanfaatan Fitur. Seluruh rerata butir berada di atas nilai tengah skala, yaitu 3.
+
+Hubungan linear antarvariabel diperiksa dengan korelasi Pearson pada skor jumlah. Hasilnya disajikan pada Tabel~\ref{tab:korelasi}.
+
+\begin{table}[H]
+\centering\small
+\caption{Korelasi Pearson antarvariabel ($N = 100$, data simulasi)}\label{tab:korelasi}
+\begin{tabular}{>{\raggedright\arraybackslash}p{4cm} c c c}
+\toprule
+\textbf{Pasangan variabel} & \textbf{$r$} & \textbf{$p$} & \textbf{Signifikan pada $\alpha = 0{,}05$}\\
+\midrule
+$X_1$ dan $X_2$ & 0,467 & $<0{,}001$ & Ya\\
+$X_1$ dan $X_3$ & 0,114 & 0,259 & Tidak\\
+$X_2$ dan $X_3$ & 0,374 & $<0{,}001$ & Ya\\
+$X_1$ dan $Y$ & 0,355 & $<0{,}001$ & Ya\\
+$X_2$ dan $Y$ & 0,632 & $<0{,}001$ & Ya\\
+$X_3$ dan $Y$ & 0,460 & $<0{,}001$ & Ya\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Seluruh korelasi bernilai positif. Korelasi terkuat dengan efektivitas koordinasi ($Y$) dimiliki oleh kualitas informasi ($X_2$) dengan $r = 0,632$, diikuti pemanfaatan fitur ($X_3$) dengan $r = 0,460$ dan kualitas sistem ($X_1$) dengan $r = 0,355$. Hanya korelasi antara $X_1$ dan $X_3$ yang tidak signifikan secara statistik.
+
+\subsection{Hasil Uji Instrumen}
+
+Validitas butir diuji pada 30 responden uji coba dengan nilai $r$ tabel sebesar 0,361, kemudian diperiksa kembali pada data utama dengan nilai $r$ tabel sebesar 0,197 untuk $N = 100$. Reliabilitas setiap variabel diuji dengan \textit{Cronbach's alpha}. Hasil uji validitas disajikan pada Tabel~\ref{tab:butir}, sedangkan hasil uji reliabilitas disajikan pada Tabel~\ref{tab:reliab}.
+
+{\small
+\begin{longtable}{l c c c c c}
+\caption{Statistik butir dan hasil uji validitas (data simulasi)}\label{tab:butir}\\
+\toprule
+\textbf{Butir} & \textbf{Mean} & \textbf{SD} & \textbf{$r$ uji coba} & \textbf{$r$ data utama} & \textbf{Keterangan}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Butir} & \textbf{Mean} & \textbf{SD} & \textbf{$r$ uji coba} & \textbf{$r$ data utama} & \textbf{Keterangan}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{6}{l}{\textbf{Kualitas Sistem}}\\
+X1.1 & 3,57 & 0,96 & 0,523 & 0,683 & Valid\\
+X1.2 & 3,64 & 1,00 & 0,691 & 0,688 & Valid\\
+X1.3 & 3,65 & 0,90 & 0,591 & 0,590 & Valid\\
+X1.4 & 3,71 & 0,97 & 0,772 & 0,764 & Valid\\
+X1.5 & 3,67 & 0,92 & 0,590 & 0,592 & Valid\\
+\multicolumn{6}{l}{\textbf{Kualitas Informasi}}\\
+X2.1 & 3,71 & 1,07 & 0,606 & 0,636 & Valid\\
+X2.2 & 3,64 & 1,04 & 0,593 & 0,690 & Valid\\
+X2.3 & 3,74 & 1,10 & 0,790 & 0,634 & Valid\\
+X2.4 & 3,76 & 0,97 & 0,588 & 0,605 & Valid\\
+\multicolumn{6}{l}{\textbf{Pemanfaatan Fitur}}\\
+X3.1 & 3,88 & 0,82 & 0,625 & 0,513 & Valid\\
+X3.2 & 3,77 & 0,89 & 0,581 & 0,659 & Valid\\
+X3.3 & 3,77 & 0,92 & 0,580 & 0,529 & Valid\\
+X3.4 & 3,80 & 0,92 & 0,687 & 0,626 & Valid\\
+\multicolumn{6}{l}{\textbf{Efektivitas Koordinasi}}\\
+Y.1 & 3,65 & 0,96 & 0,531 & 0,609 & Valid\\
+Y.2 & 3,70 & 0,95 & 0,486 & 0,624 & Valid\\
+Y.3 & 3,75 & 1,01 & 0,759 & 0,738 & Valid\\
+Y.4 & 3,70 & 0,99 & 0,424 & 0,617 & Valid\\
+\end{longtable}
+}
+
+Seluruh 17 butir memiliki $r$ hitung lebih besar daripada $r$ tabel, baik pada uji coba (nilai terendah 0,424) maupun pada data utama (nilai terendah 0,513). Tidak ada butir yang dikeluarkan atau direvisi.
+
+\begin{table}[H]
+\centering\small
+\caption{Hasil uji reliabilitas (data simulasi)}\label{tab:reliab}
+\begin{tabular}{>{\raggedright\arraybackslash}p{4.4cm} c c c c}
+\toprule
+\textbf{Variabel} & \textbf{Butir} & \textbf{$\alpha$ uji coba} & \textbf{$\alpha$ data utama} & \textbf{Keterangan}\\
+\midrule
+Kualitas Sistem & 5 & 0,828 & 0,852 & Reliabel\\
+Kualitas Informasi & 4 & 0,818 & 0,819 & Reliabel\\
+Pemanfaatan Fitur & 4 & 0,799 & 0,777 & Reliabel\\
+Efektivitas Koordinasi & 4 & 0,743 & 0,823 & Reliabel\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Nilai \textit{Cronbach's alpha} pada uji coba berkisar antara 0,743 dan 0,828, sedangkan pada data utama berkisar antara 0,777 dan 0,852. Seluruh nilai memenuhi batas $\alpha \geq 0{,}70$.
+
+\subsection{Hasil Uji Asumsi Klasik}
+
+Uji asumsi klasik dilakukan pada model regresi dengan $X_1$, $X_2$, dan $X_3$ sebagai prediktor. Pengujian meliputi normalitas residual, linearitas, multikolinearitas, dan heteroskedastisitas, kemudian dilengkapi pemeriksaan pencilan.
+
+\paragraph{Normalitas Residual}
+
+Uji Shapiro-Wilk pada residual menghasilkan $W = 0{,}994$ dengan $p = 0,944$. Nilai tersebut lebih besar daripada 0,05 sehingga residual dinyatakan berdistribusi normal. Titik pada \textit{Q-Q plot} di Gambar~\ref{fig:qq} mengikuti garis diagonal.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.55\linewidth]{babs/images/qqplot.pdf}
+\caption{\textit{Normal Q-Q plot} residual model regresi (data simulasi)}\label{fig:qq}
+\end{figure}
+
+\paragraph{Linearitas}
+
+Hubungan setiap prediktor dengan efektivitas koordinasi setelah pengaruh prediktor lain dikendalikan ditampilkan pada Gambar~\ref{fig:partial}. Titik pada ketiga panel tersebar di sekitar garis lurus dan tidak membentuk pola melengkung. Dengan demikian, asumsi linearitas dinyatakan terpenuhi.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\linewidth]{babs/images/partial.pdf}
+\caption{\textit{Partial regression plot} setiap prediktor terhadap $Y$ (data simulasi)}\label{fig:partial}
+\end{figure}
+
+\paragraph{Multikolinearitas}
+
+Hasil uji multikolinearitas disajikan pada Tabel~\ref{tab:vif}. Seluruh prediktor memiliki \textit{tolerance} lebih besar daripada 0,10 dan VIF lebih kecil daripada 10, dengan VIF tertinggi sebesar 1{,}475 pada $X_2$.
+
+\begin{table}[H]
+\centering\small
+\caption{Hasil uji multikolinearitas (data simulasi)}\label{tab:vif}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.4cm} c c >{\raggedright\arraybackslash}p{5cm}}
+\toprule
+\textbf{Prediktor} & \textbf{\textit{Tolerance}} & \textbf{VIF} & \textbf{Keterangan}\\
+\midrule
+$X_1$ & 0,778 & 1,286 & Tidak ada multikolinearitas\\
+$X_2$ & 0,678 & 1,475 & Tidak ada multikolinearitas\\
+$X_3$ & 0,856 & 1,169 & Tidak ada multikolinearitas\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Heteroskedastisitas}
+
+Uji Glejser meregresikan nilai mutlak residual pada ketiga prediktor, dan hasilnya disajikan pada Tabel~\ref{tab:glejser}. Seluruh prediktor memiliki $p > 0{,}05$. Sebaran residual terhadap nilai prediksi pada Gambar~\ref{fig:residual} juga tidak membentuk pola tertentu, sehingga tidak ditemukan gejala heteroskedastisitas.
+
+\begin{table}[H]
+\centering\small
+\caption{Hasil uji Glejser (data simulasi)}\label{tab:glejser}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.4cm} c c c >{\raggedright\arraybackslash}p{3.6cm}}
+\toprule
+\textbf{Prediktor} & \textbf{Koefisien} & \textbf{$t$} & \textbf{$p$} & \textbf{Keterangan}\\
+\midrule
+$X_1$ & 0,025 & 0,610 & 0,543 & Tidak ada gejala\\
+$X_2$ & -0,046 & -0,954 & 0,342 & Tidak ada gejala\\
+$X_3$ & -0,061 & -1,159 & 0,249 & Tidak ada gejala\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.7\linewidth]{babs/images/residual.pdf}
+\caption{Sebaran residual terhadap nilai prediksi (data simulasi)}\label{fig:residual}
+\end{figure}
+
+\paragraph{Pencilan Berpengaruh}
+
+Nilai \textit{Cook's distance} tertinggi sebesar 0{,}134. Sebanyak 6 kasus melampaui batas pemeriksaan $4/n = 0{,}04$, tetapi tidak ditemukan kesalahan pengodean pada kasus tersebut sehingga seluruhnya dipertahankan. Analisis ulang tanpa keenam kasus menghasilkan $R^2 = 0{,}599$ serta koefisien $X_1$ sebesar 0{,}083 ($p = 0,191$), $X_2$ sebesar 0{,}534 ($p$ <0,001), dan $X_3$ sebesar 0{,}320 ($p$ <0,001). Arah dan keputusan uji untuk ketiga prediktor sama dengan analisis pada seluruh responden.
+
+\subsection{Hasil Analisis Regresi Linear Berganda}
+
+Karena seluruh asumsi klasik terpenuhi, model diestimasi dengan metode \textit{ordinary least squares} pada $N = 100$. Hasil estimasi disajikan pada Tabel~\ref{tab:regresi}.
+
+\begin{table}[H]
+\centering\small
+\caption{Hasil estimasi regresi linear berganda dengan $Y$ sebagai variabel dependen (data simulasi)}\label{tab:regresi}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.2cm} c c c c c c}
+\toprule
+\textbf{Variabel} & \textbf{$b$} & \textbf{Galat baku} & \textbf{$\beta$ terstandar} & \textbf{$t$} & \textbf{$p$} & \textbf{Interval kepercayaan 95\%}\\
+\midrule
+Konstanta & 1,857 & 1,668 & -- & 1,113 & 0,269 & [-1,455; 5,168]\\
+$X_1$ & 0,082 & 0,071 & 0,098 & 1,152 & 0,252 & [-0,059; 0,223]\\
+$X_2$ & 0,457 & 0,085 & 0,487 & 5,365 & $<0{,}001$ & [0,288; 0,626]\\
+$X_3$ & 0,306 & 0,093 & 0,267 & 3,302 & 0,001 & [0,122; 0,490]\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Persamaan regresi yang diperoleh adalah sebagai berikut.
+\begin{equation}\label{eq:hasil}
+\hat{Y} = 1{,}857 + 0{,}082\,X_1 + 0{,}457\,X_2 + 0{,}306\,X_3
+\end{equation}
+Koefisien $X_2$ dan $X_3$ bertanda positif dan interval kepercayaannya tidak memuat nol, sedangkan interval kepercayaan koefisien $X_1$ memuat nol. Pemeriksaan tambahan dengan \textit{bootstrap} \citep{efron1993} 5.000 resampel menghasilkan interval kepercayaan 95\% untuk $X_1$ sebesar [-0,052; 0,223], yang juga memuat nol.
+
+\paragraph{Uji Simultan (Uji F)}
+
+Hasil uji F disajikan pada Tabel~\ref{tab:anova}. Nilai $F$ hitung sebesar 27{,}772 dengan derajat bebas 3 dan 96 serta $p$ <0,001. Karena $p < 0{,}05$, hipotesis nol bahwa seluruh koefisien kemiringan sama dengan nol ditolak sehingga model dinyatakan layak.
+
+\begin{table}[H]
+\centering\small
+\caption{Hasil analisis varians model regresi (data simulasi)}\label{tab:anova}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.6cm} c c c c c}
+\toprule
+\textbf{Sumber} & \textbf{Jumlah kuadrat} & \textbf{db} & \textbf{Kuadrat tengah} & \textbf{$F$} & \textbf{$p$}\\
+\midrule
+Regresi & 458,124 & 3 & 152,708 & 27,772 & $<0{,}001$\\
+Residual & 527,876 & 96 & 5,499 &  & \\
+Total & 986,000 & 99 &  &  & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Uji Parsial (Uji t)}
+
+Keputusan uji t untuk setiap hipotesis disajikan pada Tabel~\ref{tab:hipotesis}. Hipotesis nol $H_{02}$ dan $H_{03}$ ditolak karena $p < 0{,}05$, sedangkan $H_{01}$ gagal ditolak karena $p \geq 0{,}05$. Faktor kualitas informasi dan pemanfaatan fitur dinyatakan berpengaruh signifikan secara statistik, sedangkan kualitas sistem belum terbukti berpengaruh.
+
+\begin{table}[H]
+\centering\small
+\caption{Keputusan uji t terhadap hipotesis nol (data simulasi)}\label{tab:hipotesis}
+\begin{tabular}{c >{\raggedright\arraybackslash}p{3.4cm} c c c >{\raggedright\arraybackslash}p{3cm}}
+\toprule
+\textbf{Hipotesis} & \textbf{Prediktor} & \textbf{$t$} & \textbf{$p$} & \textbf{Keputusan} & \textbf{Kesimpulan}\\
+\midrule
+$H_{01}$ & Kualitas sistem & 1,152 & 0,252 & Gagal ditolak & Belum terbukti berpengaruh\\
+$H_{02}$ & Kualitas informasi & 5,365 & $<0{,}001$ & Ditolak & Berpengaruh\\
+$H_{03}$ & Pemanfaatan fitur PMIS & 3,302 & 0,001 & Ditolak & Berpengaruh\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Koefisien Determinasi}
+
+Ukuran kecocokan model disajikan pada Tabel~\ref{tab:model}. Nilai $R^2$ sebesar 0{,}465 menunjukkan bahwa 46{,}5\% variasi efektivitas koordinasi dijelaskan oleh kualitas sistem, kualitas informasi, dan pemanfaatan fitur secara bersama-sama. Sisanya, yaitu 53{,}5\%, berkaitan dengan faktor di luar model.
+
+\begin{table}[H]
+\centering\small
+\caption{Ringkasan model regresi (data simulasi)}\label{tab:model}
+\begin{tabular}{c c c c}
+\toprule
+\textbf{$R$} & \textbf{$R^2$} & \textbf{\textit{Adjusted} $R^2$} & \textbf{Galat baku estimasi}\\
+\midrule
+0,682 & 0,465 & 0,448 & 2,345\\
+\bottomrule
+\end{tabular}
+\end{table}

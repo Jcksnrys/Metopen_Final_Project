@@ -1,0 +1,327 @@
+% Memerlukan paket: natbib (opsi round), amsmath, array, longtable, booktabs, float,
+% tikz dengan \usetikzlibrary{positioning,arrows.meta,shapes.geometric}
+\providecommand{\perlusitasi}{\textbf{[perlu sitasi]}}
+\providecommand{\isian}[1]{\textbf{[isi: #1]}}
+
+\chapter{METODOLOGI PENELITIAN}
+
+Bab ini menjelaskan jenis penelitian, variabel, hipotesis, instrumen, sampel, pengumpulan data, analisis data, dan peralatan pendukung. Rincian prosedur disajikan agar penelitian dapat direplikasi. Seluruh tahapan diarahkan untuk menjawab rumusan masalah pada Bab 1.
+
+\section{Jenis dan Pendekatan Penelitian}
+
+Penelitian ini menggunakan pendekatan kuantitatif dengan jenis penelitian eksplanatori. Pendekatan tersebut dipilih karena penelitian menguji pengaruh tiga variabel independen terhadap satu variabel dependen. Data dikumpulkan melalui survei kuesioner dan dianalisis dengan regresi linear berganda.
+
+Desain yang digunakan adalah potong lintang (\textit{cross-sectional}), yaitu setiap responden diukur satu kali. Unit analisisnya adalah persepsi individu anggota organisasi atau kepanitiaan. Istilah pengaruh merujuk pada hubungan prediktif dalam model, sehingga hasilnya tidak membuktikan hubungan sebab-akibat.
+
+\section{Variabel dan Definisi Operasional}
+
+Penelitian ini menggunakan tiga variabel independen dan satu variabel dependen. Definisi operasional serta tipe skor setiap variabel disajikan pada Tabel~\ref{tab:definisi}.
+
+\begin{table}[H]
+\centering\small
+\caption{Variabel dan definisi operasional}\label{tab:definisi}
+\begin{tabular}{>{\raggedright\arraybackslash}p{3cm} >{\raggedright\arraybackslash}p{2cm} >{\raggedright\arraybackslash}p{5.2cm} >{\raggedright\arraybackslash}p{2.2cm}}
+\toprule
+\textbf{Variabel} & \textbf{Jenis} & \textbf{Definisi operasional} & \textbf{Tipe skor}\\
+\midrule
+Kualitas Sistem ($X_1$) & Independen & Persepsi anggota terhadap mutu aplikasi utama sebagai sistem & \textit{Summed score}, 5--25\\
+\addlinespace
+Kualitas Informasi ($X_2$) & Independen & Persepsi anggota terhadap mutu informasi proyek pada aplikasi utama & \textit{Summed score}, 4--20\\
+\addlinespace
+Pemanfaatan Fitur PMIS ($X_3$) & Independen & Tingkat pemakaian fitur aplikasi pada tugas proyek & \textit{Summed score}, 4--20\\
+\addlinespace
+Efektivitas Koordinasi Tim Proyek ($Y$) & Dependen & Persepsi anggota terhadap hasil pengelolaan ketergantungan pekerjaan dalam tim & \textit{Summed score}, 4--20\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Butir $X_1$ dan $X_2$ diadaptasi dari butir \citet{wixom2005}, dengan memilih satu butir untuk setiap dimensi, menerjemahkannya, dan mengubah skala tujuh poin menjadi lima poin. Butir $X_3$ disusun mengikuti pendekatan pengukuran penggunaan sistem dari \citet{burtonjones2006}. Butir $Y$ disusun dengan mengacu pada konsep koordinasi \citep{malone1994,faraj2000}.
+
+Pemetaan variabel, indikator, dan pernyataan disajikan pada Tabel~\ref{tab:butir}. Kolom dasar mencantumkan kode butir asal untuk $X_1$ dan $X_2$ serta sumber acuan konsep untuk $X_3$ dan $Y$.
+
+{\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{1cm} >{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}p{6cm} >{\raggedright\arraybackslash}p{2.8cm}}
+\caption{Pemetaan variabel, indikator, dan butir pernyataan}\label{tab:butir}\\
+\toprule
+\textbf{Kode} & \textbf{Indikator} & \textbf{Pernyataan} & \textbf{Dasar}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Kode} & \textbf{Indikator} & \textbf{Pernyataan} & \textbf{Dasar}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{4}{l}{\textbf{Kualitas Sistem ($X_1$)}}\\
+X1.1 & Keandalan & Aplikasi yang digunakan tim jarang mengalami gangguan saat dipakai. & Adaptasi RELI1\\
+X1.2 & Fleksibilitas & Aplikasi tersebut dapat disesuaikan dengan kebutuhan pekerjaan tim. & Adaptasi FLEX1\\
+X1.3 & Integrasi & Aplikasi tersebut dapat menggabungkan data dari berbagai bagian atau kanal proyek. & Adaptasi INTE1\\
+X1.4 & Aksesibilitas & Aplikasi tersebut membuat informasi proyek mudah diakses. & Adaptasi ACCE3\\
+X1.5 & Ketepatan waktu respons & Aplikasi tersebut merespons perintah pengguna dengan cepat. & Adaptasi TIME3\\
+\addlinespace
+\multicolumn{4}{l}{\textbf{Kualitas Informasi ($X_2$)}}\\
+X2.1 & Kelengkapan & Informasi proyek yang tersedia di aplikasi sudah lengkap untuk menyelesaikan tugas. & Adaptasi COMP3\\
+X2.2 & Akurasi & Informasi proyek di aplikasi sesuai dengan kondisi sebenarnya. & Adaptasi ACCU3\\
+X2.3 & Format & Informasi proyek disajikan dalam bentuk yang mudah dipahami. & Adaptasi FORM3\\
+X2.4 & Kemutakhiran & Informasi proyek di aplikasi merupakan informasi terbaru. & Adaptasi CURR1\\
+\addlinespace
+\multicolumn{4}{l}{\textbf{Pemanfaatan Fitur PMIS ($X_3$)}}\\
+X3.1 & Perencanaan & Saya memakai fitur perencanaan atau jadwal untuk menyusun pekerjaan proyek. & \citet{burtonjones2006}\\
+X3.2 & Penugasan & Saya memakai fitur penugasan untuk menerima atau memberikan tugas. & \citet{burtonjones2006}\\
+X3.3 & Pemantauan progres & Saya memakai fitur pemantauan untuk memperbarui atau memeriksa status pekerjaan. & \citet{burtonjones2006}\\
+X3.4 & Berbagi dokumen & Saya memakai fitur berbagi dokumen untuk bertukar berkas proyek. & \citet{burtonjones2006}\\
+\addlinespace
+\multicolumn{4}{l}{\textbf{Efektivitas Koordinasi Tim Proyek ($Y$)}}\\
+Y.1 & Kejelasan pembagian tugas & Setiap anggota tim mengetahui tugas dan tanggung jawabnya. & \citet{malone1994}\\
+Y.2 & Ketepatan pertukaran informasi & Informasi yang dibutuhkan sampai kepada anggota yang tepat pada waktunya. & \citet{faraj2000}\\
+Y.3 & Sinkronisasi pekerjaan & Pekerjaan antaranggota dan antardivisi berjalan selaras tanpa tumpang tindih. & \citet{malone1994}\\
+Y.4 & Pemantauan progres & Tim dapat mengetahui perkembangan pekerjaan dan hambatannya dengan jelas. & \citet{malone1994}\\
+\end{longtable}
+}
+
+Setiap pernyataan dijawab dengan skala Likert lima poin. Kategori dan skor jawaban disajikan pada Tabel~\ref{tab:likert}.
+
+\begin{table}[H]
+\centering\small
+\caption{Skala Likert lima poin}\label{tab:likert}
+\begin{tabular}{lc}
+\toprule
+\textbf{Kategori jawaban} & \textbf{Skor}\\
+\midrule
+Sangat Tidak Setuju & 1\\
+Tidak Setuju & 2\\
+Netral & 3\\
+Setuju & 4\\
+Sangat Setuju & 5\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Hipotesis Penelitian}
+
+Hipotesis menguji hubungan setiap variabel independen dengan variabel dependen. Kerangka hubungan antarvariabel ditunjukkan pada Gambar~\ref{fig:kerangka}.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[kotak/.style={draw, rounded corners, align=center, minimum width=4.2cm, minimum height=1cm}, >=Latex, font=\small]
+\node[kotak] (x1) {Kualitas Sistem ($X_1$)};
+\node[kotak, below=0.6cm of x1] (x2) {Kualitas Informasi ($X_2$)};
+\node[kotak, below=0.6cm of x2] (x3) {Pemanfaatan Fitur PMIS ($X_3$)};
+\node[kotak, right=3cm of x2] (y) {Efektivitas Koordinasi\\Tim Proyek ($Y$)};
+\draw[->] (x1.east) -- node[above, sloped] {$H_{11}$} (y.north west);
+\draw[->] (x2.east) -- node[above] {$H_{12}$} (y.west);
+\draw[->] (x3.east) -- node[below, sloped] {$H_{13}$} (y.south west);
+\end{tikzpicture}
+\caption{Kerangka hubungan antarvariabel}\label{fig:kerangka}
+\end{figure}
+
+Hipotesis nol dan hipotesis alternatif dirumuskan secara dua arah. Rumusan setiap pasangan hipotesis adalah sebagai berikut.
+\begin{description}
+\item[$H_{01}$] Kualitas sistem tidak berpengaruh terhadap efektivitas koordinasi tim proyek ($\beta_1 = 0$).
+\item[$H_{11}$] Kualitas sistem berpengaruh terhadap efektivitas koordinasi tim proyek ($\beta_1 \neq 0$).
+\item[$H_{02}$] Kualitas informasi tidak berpengaruh terhadap efektivitas koordinasi tim proyek ($\beta_2 = 0$).
+\item[$H_{12}$] Kualitas informasi berpengaruh terhadap efektivitas koordinasi tim proyek ($\beta_2 \neq 0$).
+\item[$H_{03}$] Pemanfaatan fitur PMIS tidak berpengaruh terhadap efektivitas koordinasi tim proyek ($\beta_3 = 0$).
+\item[$H_{13}$] Pemanfaatan fitur PMIS berpengaruh terhadap efektivitas koordinasi tim proyek ($\beta_3 \neq 0$).
+\end{description}
+
+\section{Instrumen Penelitian}
+
+Instrumen penelitian berupa kuesioner daring yang diisi sendiri oleh responden. Pemetaan instrumen terhadap variabel disajikan pada Tabel~\ref{tab:instrumen}.
+
+\begin{table}[H]
+\centering\small
+\caption{Pemetaan instrumen dan variabel}\label{tab:instrumen}
+\begin{tabular}{>{\raggedright\arraybackslash}p{4cm} >{\raggedright\arraybackslash}p{4cm} >{\raggedright\arraybackslash}p{4.6cm}}
+\toprule
+\textbf{Variabel penelitian} & \textbf{Instrumen pengukuran} & \textbf{Bentuk dan satuan data}\\
+\midrule
+Kualitas Sistem ($X_1$) & Kuesioner X1.1--X1.5 & Skor jumlah 5--25\\
+Kualitas Informasi ($X_2$) & Kuesioner X2.1--X2.4 & Skor jumlah 4--20\\
+Pemanfaatan Fitur ($X_3$) & Kuesioner X3.1--X3.4 & Skor jumlah 4--20\\
+Efektivitas Koordinasi ($Y$) & Kuesioner Y.1--Y.4 & Skor jumlah 4--20\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Skor butir bersifat ordinal, sedangkan skor jumlah diperlakukan sebagai data interval \citep{norman2010}. Kuesioner juga memuat pertanyaan saringan, persetujuan partisipasi, dan karakteristik responden. Karakteristik tersebut meliputi aplikasi utama, jenis tim, jabatan, lama keanggotaan, dan pengalaman memakai aplikasi.
+
+Petunjuk pengisian meminta responden merujuk pada satu kepanitiaan atau program kerja yang sedang berjalan atau paling akhir. Responden juga diminta menilai satu aplikasi utama yang digunakan dalam proyek tersebut. Ketentuan ini menjaga agar seluruh jawaban seorang responden memiliki acuan yang sama.
+
+\section{Populasi, Sampel, dan Teknik Pengambilan Sampel}
+
+\subsection{Populasi}
+
+Populasi penelitian adalah mahasiswa anggota organisasi dan kepanitiaan aktif di FILKOM Universitas Brawijaya. Jumlah populasi pada periode penelitian adalah 600 mahasiswa berdasarkan rekapitulasi keanggotaan organisasi dan kepanitiaan aktif. Seorang mahasiswa yang mengikuti beberapa tim tetap dihitung satu kali.
+
+\subsection{Kriteria Responden}
+
+Responden harus berstatus mahasiswa FILKOM Universitas Brawijaya dan aktif sebagai anggota organisasi atau panitia pada periode pengumpulan data. Responden juga harus pernah menggunakan aplikasi digital untuk mengelola proyek atau program kerja. Respons dikeluarkan apabila kriteria tidak terpenuhi, persetujuan tidak diberikan, jawaban tidak lengkap, atau pengisian terduplikasi.
+
+\subsection{Teknik Pengambilan Sampel}
+
+Penelitian ini menggunakan \textit{purposive sampling}, yaitu teknik nonprobabilitas berdasarkan kriteria yang telah ditetapkan \citep{etikan2016}. Teknik ini dipilih karena responden harus memiliki pengalaman langsung dengan objek penelitian. Konsekuensinya, generalisasi hasil ke seluruh populasi dilakukan secara terbatas.
+
+\subsection{Ukuran Sampel}
+
+Ukuran sampel ditentukan melalui analisis daya \textit{a priori} untuk uji F regresi dengan tiga prediktor \citep{cohen1988,faul2009}. Perhitungan menggunakan ukuran efek $f^2 = 0{,}15$, taraf signifikansi $\alpha = 0{,}05$, dan parameter nonsentralitas $\lambda = f^2 \times n$. Hasil perhitungan pada beberapa tingkat daya disajikan pada Tabel~\ref{tab:daya}.
+
+\begin{table}[H]
+\centering\small
+\caption{Ukuran sampel minimum menurut daya uji}\label{tab:daya}
+\begin{tabular}{ccc}
+\toprule
+\textbf{Daya uji} & \textbf{Uji F (tiga prediktor)} & \textbf{Uji satu koefisien}\\
+\midrule
+0,80 & 77 & 55\\
+0,90 & 99 & 73\\
+0,95 & 119 & 89\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Penelitian ini menargetkan 119 respons valid, sedangkan 77 respons ditetapkan sebagai batas minimum. Kuesioner disebarkan kepada sekitar 140 calon responden dengan asumsi 15\% respons tidak memenuhi syarat. Sebanyak 30 responden uji coba tidak diikutkan dalam sampel utama.
+
+\section{Teknik Pengumpulan Data}
+
+Data primer dikumpulkan melalui kuesioner daring. Tahapan pengumpulan data dilakukan secara berurutan seperti ditunjukkan pada Gambar~\ref{fig:alur}.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[proses/.style={draw, rounded corners, align=center, text width=6cm, minimum height=0.8cm}, pilih/.style={draw, diamond, aspect=3, align=center, inner sep=1pt}, samping/.style={draw, rounded corners, align=center, text width=2.8cm, minimum height=0.8cm}, >=Latex, font=\small, node distance=0.5cm]
+\node[proses] (a) {Menyusun dan menelaah butir};
+\node[proses, below=of a] (b) {Uji coba pada 30 responden};
+\node[proses, below=of b] (c) {Uji validitas dan reliabilitas};
+\node[pilih, below=of c] (d) {Instrumen layak?};
+\node[proses, below=0.7cm of d] (e) {Menyebarkan kuesioner utama};
+\node[proses, below=of e] (f) {Menyaring respons};
+\node[pilih, below=of f] (g) {Respons cukup?};
+\node[proses, below=0.7cm of g] (h) {Menganalisis data};
+\node[samping, right=2cm of d] (r) {Merevisi butir};
+\node[samping, right=2cm of g] (l) {Melanjutkan penyebaran};
+\draw[->] (a) -- (b);
+\draw[->] (b) -- (c);
+\draw[->] (c) -- (d);
+\draw[->] (d) -- node[right] {ya} (e);
+\draw[->] (e) -- (f);
+\draw[->] (f) -- (g);
+\draw[->] (g) -- node[right] {ya} (h);
+\draw[->] (d) -- node[above] {tidak} (r);
+\draw[->] (g) -- node[above] {tidak} (l);
+\draw[->] (r) |- (b);
+\draw[->] (l) |- (e);
+\end{tikzpicture}
+\caption{Diagram alir pengumpulan data}\label{fig:alur}
+\end{figure}
+
+Penyusunan butir ditelaah bersama dosen pembimbing sebelum uji coba. Butir yang tidak memenuhi syarat direvisi atau dikeluarkan dengan tetap mempertahankan keterwakilan indikator, dan perubahan besar diuji ulang. Penyebaran dilanjutkan sampai target respons terpenuhi atau periode pengumpulan data 9 sampai 22 November 2026 berakhir.
+
+Beberapa faktor di luar variabel penelitian dapat memengaruhi jawaban. Faktor tersebut dan cara pengendaliannya disajikan pada Tabel~\ref{tab:pengganggu}.
+
+\begin{table}[H]
+\centering\small
+\caption{Variabel pengganggu dan pengendaliannya}\label{tab:pengganggu}
+\begin{tabular}{>{\raggedright\arraybackslash}p{4.8cm} >{\raggedright\arraybackslash}p{8cm}}
+\toprule
+\textbf{Faktor} & \textbf{Pengendalian}\\
+\midrule
+Perbedaan jenis aplikasi & Satu aplikasi utama dipilih dan jenisnya dicatat\\
+Jenis tim, jabatan, lama keanggotaan, dan pengalaman digital & Dicatat, dilaporkan, dan dapat digunakan pada analisis tambahan\\
+Fase proyek dan daya ingat & Proyek yang sedang berjalan atau paling akhir dijadikan acuan\\
+Bias jawaban dan metode tunggal & Pengisian anonim dan bagian variabel independen dipisahkan dari variabel dependen \citep{podsakoff2003}\\
+Respons ganda dan pengelompokan tim & Satu respons per orang; sebaran tim diupayakan merata dan dikodekan\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Tahapan Analisis Data}
+
+Analisis dilakukan dengan Python 3.13 dengan pustaka NumPy 2.5 dan SciPy 1.18 pada taraf signifikansi $\alpha = 0{,}05$. Urutannya meliputi pengolahan data, statistik deskriptif, uji instrumen, uji asumsi klasik, regresi, dan penarikan kesimpulan.
+
+\subsection{Pengolahan Data dan Statistik Deskriptif}
+
+Setiap respons diperiksa terhadap kriteria, kelengkapan, duplikasi, dan pola jawaban seragam. Jawaban yang memenuhi syarat dikodekan dari 1 sampai 5, lalu dijumlahkan untuk setiap variabel. Jumlah respons yang dikeluarkan beserta alasannya dilaporkan.
+
+Statistik deskriptif meliputi profil responden serta \textit{mean}, median, standar deviasi, nilai minimum, dan nilai maksimum setiap variabel. Sebaran skor juga ditampilkan dengan \textit{boxplot}. Rerata butir digunakan agar variabel dengan jumlah butir berbeda dapat dibandingkan secara deskriptif.
+
+\subsection{Uji Instrumen}
+
+Validitas butir diuji dengan korelasi antara skor butir dan skor total variabel tanpa butir tersebut (\textit{corrected item-total correlation}) \citep{nunnally1994}. Pada uji coba dengan 30 responden, butir dinyatakan valid apabila $r$ hitung lebih besar daripada $r$ tabel sebesar 0,361. Nilai tersebut berlaku untuk derajat bebas 28 dan pengujian dua arah.
+
+Reliabilitas setiap variabel diuji dengan \textit{Cronbach's alpha} sesuai Persamaan~\ref{eq:alpha} \citep{cronbach1951,nunnally1994}. Pada persamaan tersebut, $m$ adalah jumlah butir, $s_i^2$ adalah varians butir, dan $s_t^2$ adalah varians skor total. Variabel dinyatakan reliabel apabila $\alpha_c \geq 0{,}70$.
+\begin{equation}\label{eq:alpha}
+\alpha_c = \frac{m}{m-1}\left(1 - \frac{\sum s_i^2}{s_t^2}\right)
+\end{equation}
+
+Reliabilitas dihitung kembali pada data utama. Korelasi butir dengan total juga diperiksa kembali dan perubahannya dilaporkan.
+
+\subsection{Uji Asumsi Klasik}
+
+Uji asumsi klasik dilakukan pada model regresi sebelum hasil inferensi ditafsirkan. Metode, kriteria, dan tindakan apabila asumsi dilanggar disajikan pada Tabel~\ref{tab:asumsi}.
+
+\begin{table}[H]
+\centering\small
+\caption{Uji asumsi klasik dan kriteria keputusan}\label{tab:asumsi}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.8cm} >{\raggedright\arraybackslash}p{3.3cm} >{\raggedright\arraybackslash}p{3cm} >{\raggedright\arraybackslash}p{3.4cm}}
+\toprule
+\textbf{Asumsi} & \textbf{Metode} & \textbf{Kriteria terpenuhi} & \textbf{Jika dilanggar}\\
+\midrule
+Normalitas residual & Shapiro-Wilk dan \textit{Q-Q plot} & $p > 0{,}05$ & Interval kepercayaan \textit{bootstrap}\\
+\addlinespace
+Linearitas & \textit{Partial regression plot} & Tidak tampak pola melengkung & Bentuk model ditinjau\\
+\addlinespace
+Multikolinearitas & \textit{Tolerance} dan VIF & \textit{Tolerance} $> 0{,}10$ dan VIF $< 10$ & Butir dan model ditinjau\\
+\addlinespace
+Homoskedastisitas & Uji Glejser dan plot residual & $p > 0{,}05$ dan sebaran tidak berpola & Galat baku \textit{robust} HC3\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Batas pada tabel tersebut mengikuti kaidah yang lazim pada analisis regresi \citep{hair2019,montgomery2012}. Uji Shapiro-Wilk \citep{shapiro1965}, uji Glejser \citep{glejser1969}, dan \textit{Cook's distance} \citep{cook1977} dilakukan sesuai prosedur aslinya. Galat baku \textit{robust} HC3 \citep{long2000} dan interval kepercayaan \textit{bootstrap} \citep{efron1993} digunakan hanya apabila asumsi yang bersangkutan dilanggar. Nilai VIF untuk prediktor ke-$j$ dihitung sebagai $1/(1-R_j^2)$. Uji autokorelasi tidak dilakukan karena data bersifat potong lintang dan tidak memiliki urutan waktu.
+
+Pencilan berpengaruh diperiksa dengan \textit{Cook's distance}. Kasus yang berpengaruh ditelusuri kebenarannya dan tidak dihapus hanya karena mengubah hasil. Analisis dengan dan tanpa kasus tersebut dilaporkan sebagai pemeriksaan ketahanan.
+
+\subsection{Analisis Regresi Linear Berganda}
+
+Model pada Persamaan~\ref{eq:model} diestimasi dengan seluruh prediktor dimasukkan secara bersamaan. Persamaan estimasinya ditunjukkan pada Persamaan~\ref{eq:estimasi}.
+\begin{equation}\label{eq:estimasi}
+\hat{Y} = a + b_1 X_1 + b_2 X_2 + b_3 X_3
+\end{equation}
+Koefisien tidak terstandar, koefisien terstandar, galat baku, dan interval kepercayaan 95\% dilaporkan. Koefisien terstandar digunakan untuk membandingkan besar hubungan antarprediktor secara deskriptif.
+
+\subsection{Uji F}
+
+Uji F dilakukan untuk menilai kelayakan model secara simultan berdasarkan Persamaan~\ref{eq:f}. Hipotesis nolnya adalah $\beta_1 = \beta_2 = \beta_3 = 0$, sedangkan hipotesis alternatifnya adalah minimal satu koefisien tidak sama dengan nol. Hipotesis nol ditolak apabila $p < 0{,}05$.
+
+\subsection{Uji t}
+
+Uji t dilakukan untuk menguji $H_{01}$, $H_{02}$, dan $H_{03}$ berdasarkan Persamaan~\ref{eq:t}. Hipotesis nol ditolak apabila $p < 0{,}05$, dan arah hubungan dibaca dari tanda koefisien. Apabila $p \geq 0{,}05$, faktor tersebut dinyatakan belum terbukti berpengaruh, bukan terbukti tidak berpengaruh.
+
+\subsection{Koefisien Determinasi}
+
+Koefisien determinasi dihitung berdasarkan Persamaan~\ref{eq:r2} dan~\ref{eq:adjr2}. Nilai $R^2$ menunjukkan proporsi variasi efektivitas koordinasi yang dijelaskan oleh ketiga prediktor. Nilai \textit{adjusted} $R^2$ dilaporkan sebagai ukuran yang memperhitungkan jumlah prediktor.
+
+\subsection{Penarikan Kesimpulan}
+
+Rumusan masalah dijawab dengan menyebutkan faktor yang berpengaruh dan faktor yang belum terbukti berpengaruh berdasarkan uji t. Jawaban tersebut disertai arah, besar koefisien, serta nilai \textit{adjusted} $R^2$. Penjelasan mengenai alasan hasil tersebut disampaikan pada pembahasan sebagai interpretasi teoretis, bukan sebagai bukti kausal.
+
+Uji \textit{post-hoc} tidak diterapkan karena penelitian ini tidak membandingkan kelompok. Kesimpulan juga dibatasi pada persepsi responden dalam ruang lingkup penelitian.
+
+\section{Peralatan Pendukung}
+
+Peralatan digunakan untuk menyebarkan kuesioner, mengolah data, dan menyusun laporan. Spesifikasinya disajikan pada Tabel~\ref{tab:alat}.
+
+\begin{table}[H]
+\centering\small
+\caption{Peralatan pendukung}\label{tab:alat}
+\begin{tabular}{>{\raggedright\arraybackslash}p{4.5cm} >{\raggedright\arraybackslash}p{8cm}}
+\toprule
+\textbf{Komponen} & \textbf{Spesifikasi}\\
+\midrule
+Prosesor dan memori & Prosesor Intel Xeon 2 inti, memori 7 GB\\
+Sistem operasi & Ubuntu 24.04 LTS\\
+Pengumpulan data & Formulir daring Google Forms\\
+Analisis statistik & Python 3.13 dengan NumPy 2.5 dan SciPy 1.18 (regresi, uji asumsi, dan grafik dengan Matplotlib)\\
+\bottomrule
+\end{tabular}
+\end{table}
